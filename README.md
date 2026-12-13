@@ -1,5 +1,5 @@
 <h1 align="center">Idriss Saadallah</h1>
-<p align="center"><strong>AI Scientist &amp; Engineer · Recherche appliquée et ingénierie logicielle</strong></p>
+<p align="center"><strong>AI Scientist &amp; Engineer · Recherche appliquée · Ingénierie logicielle et orchestration d’agents</strong></p>
 <p align="center">
   <a href="https://scholar.google.com/citations?user=pTz-PlsAAAAJ"><img alt="Profil Google Scholar d’Idriss Saadallah" src="https://img.shields.io/badge/Google%20Scholar-315EAF?style=for-the-badge"></a>
   <a href="https://github.com/IX-World/OCR-AJAMI-Hausa"><img alt="Dépôt OCR AJAMI Hausa" src="https://img.shields.io/badge/D%C3%A9p%C3%B4t%20OCR-155E75?style=for-the-badge"></a>
@@ -87,6 +87,8 @@ Sur d’autres projets GitHub, j’interviens comme **AI Scientist & Engineer**.
 
 - **IA appliquée.** Je prépare les données, prototype des approches et compare leurs résultats par l’évaluation de modèles et l’analyse d’erreurs.
 - **Ingénierie logicielle.** J’intègre ces approches dans des applications, j’automatise les tests et je documente les choix techniques. Les issues et les pull requests facilitent le suivi des changements et la reprise du code.
+
+- **Workflows agentiques et CI/CD.** J’ai mis en place des pipelines CI/CD qui font intervenir plusieurs agents aux rôles distincts. J’en coordonne les tâches et l’ordre d’exécution au sein du pipeline.
 
 ## 📚 Publications sélectionnées
 
