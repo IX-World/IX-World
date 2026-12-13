@@ -8,6 +8,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/IX-World/OCR-AJAMI-Hausa/actions/workflows/tests.yml"><img alt="Tests OCR sur la branche principale" src="https://github.com/IX-World/OCR-AJAMI-Hausa/actions/workflows/tests.yml/badge.svg?branch=main"></a>
+  <a href="https://doi.org/10.5281/zenodo.25163095"><img alt="DOI Zenodo du code OCR V12" src="https://zenodo.org/badge/DOI/10.5281/zenodo.25163095.svg"></a>
 </p>
 
 ## 🧭 Domaines de travail
