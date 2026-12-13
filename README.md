@@ -10,6 +10,7 @@
   <a href="https://github.com/IX-World/OCR-AJAMI-Hausa/actions/workflows/tests.yml"><img alt="Tests OCR sur la branche principale" src="https://github.com/IX-World/OCR-AJAMI-Hausa/actions/workflows/tests.yml/badge.svg?branch=main"></a>
   <a href="https://doi.org/10.5281/zenodo.25163095"><img alt="DOI Zenodo du code OCR V12" src="https://zenodo.org/badge/DOI/10.5281/zenodo.25163095.svg"></a>
   <a href="https://www.bestpractices.dev/en/projects/18114/silver"><img alt="OpenSSF Best Practices Silver" src="https://www.bestpractices.dev/projects/18114/badge"></a>
+  <a href="https://scorecard.dev/viewer/?uri=github.com/IX-World/OCR-AJAMI-Hausa"><img alt="OpenSSF Scorecard" src="https://api.scorecard.dev/projects/github.com/IX-World/OCR-AJAMI-Hausa/badge"></a>
 </p>
 
 ## 🧭 Domaines de travail
