@@ -6,6 +6,9 @@
   <a href="https://huggingface.co/datasets/IntelligenceResearchLab/Hausa"><img alt="Corpus haoussa sur Hugging Face" src="https://img.shields.io/badge/Corpus%20haoussa-8A4B16?style=for-the-badge"></a>
   <a href="https://linguistics.apex.bzh/"><img alt="Studio Ajami" src="https://img.shields.io/badge/Studio%20Ajami-176746?style=for-the-badge"></a>
 </p>
+<p align="center">
+  <a href="https://github.com/IX-World/OCR-AJAMI-Hausa/actions/workflows/tests.yml"><img alt="Tests OCR sur la branche principale" src="https://github.com/IX-World/OCR-AJAMI-Hausa/actions/workflows/tests.yml/badge.svg?branch=main"></a>
+</p>
 
 ## 🧭 Domaines de travail
 
@@ -73,8 +76,6 @@ Sur les **401 images** du test expérimental, V12 mesure **33,54 % d’erreur pa
 Travail collectif sur l’effet du découpage de documents dans un système de génération augmentée par recherche pour la détection de la désinformation en santé. [Étude AIxPAC](https://ceur-ws.org/Vol-3923/Paper_5.pdf).
 
 ## 🛠️ Contributions techniques publiques
-
-[![Tests OCR](https://github.com/IX-World/OCR-AJAMI-Hausa/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/IX-World/OCR-AJAMI-Hausa/actions/workflows/tests.yml)
 
 - **Automatisation des tests.** [PR d’intégration de la CI](https://github.com/IX-World/OCR-AJAMI-Hausa/pull/3) et [exécution de référence sur `main`](https://github.com/IX-World/OCR-AJAMI-Hausa/actions/runs/49137294851) avec 50 tests unitaires et un parcours OCR sur des images synthétiques.
 - **Évaluation expérimentale.** [Comparaison V9 à V12 sur la même partition](https://github.com/IX-World/OCR-AJAMI-Hausa/blob/main/models/v12_all_grouped_20261018/COMPARISON.md), avec résultats par caractère et par mot, limites de généralisation et métriques détaillées.
