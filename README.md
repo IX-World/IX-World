@@ -1,16 +1,27 @@
-<h1 align="center">IX-World</h1>
-<p align="center"><strong>OCR de manuscrits · Corpus annotés · Langues africaines</strong></p>
+<h1 align="center">Idriss Saadallah</h1>
+<p align="center"><strong>AI Scientist &amp; Engineer · Recherche appliquée et ingénierie logicielle</strong></p>
 <p align="center">
+  <a href="https://scholar.google.com/citations?user=pTz-PlsAAAAJ"><img alt="Profil Google Scholar d’Idriss Saadallah" src="https://img.shields.io/badge/Google%20Scholar-315EAF?style=for-the-badge"></a>
   <a href="https://github.com/IX-World/OCR-AJAMI-Hausa"><img alt="Dépôt OCR AJAMI Hausa" src="https://img.shields.io/badge/D%C3%A9p%C3%B4t%20OCR-155E75?style=for-the-badge"></a>
   <a href="https://huggingface.co/datasets/IntelligenceResearchLab/Hausa"><img alt="Corpus haoussa sur Hugging Face" src="https://img.shields.io/badge/Corpus%20haoussa-8A4B16?style=for-the-badge"></a>
   <a href="https://linguistics.apex.bzh/"><img alt="Studio Ajami" src="https://img.shields.io/badge/Studio%20Ajami-176746?style=for-the-badge"></a>
 </p>
 
-## 🔎 Axe de recherche
+## 🧭 Domaines de travail
+
+Je conçois, évalue et implémente des systèmes d’intelligence artificielle. Mes travaux publics couvrent la reconnaissance de manuscrits, la génération augmentée par recherche (RAG) et les outils qui rendent ces expériences vérifiables.
+
+| Domaine | Exemple public |
+| --- | --- |
+| **Développement logiciel** | [Studio Ajami](https://linguistics.apex.bzh/) pour la transcription et la relecture collaborative. |
+| **Données et IA appliquée** | [OCR de manuscrits haoussa](https://github.com/IX-World/OCR-AJAMI-Hausa/releases) et [recherche documentaire pour le RAG](https://ceur-ws.org/Vol-3923/Paper_5.pdf). |
+| **Recherche reproductible** | [Protocole par manuscrit](https://github.com/IX-World/OCR-AJAMI-Hausa/blob/main/README_HAUSA_GROUPED_20261016.md) et [tests automatisés sur CPU](https://github.com/IX-World/OCR-AJAMI-Hausa/actions/workflows/tests.yml). |
+
+## 🔎 Projet présenté · Ajami
 
 Comment passer d’une image de manuscrit haoussa en écriture ajami à une transcription latine vérifiable ? Le travail relie la constitution du corpus, la relecture des transcriptions et l’évaluation de la reconnaissance sur des manuscrits distincts.
 
-| Images valides | Répartition expérimentale | Articles |
+| Images valides | Répartition expérimentale | Articles Ajami |
 | :---: | :---: | :---: |
 | **5 573** | **4 972 / 200 / 401** | **2** |
 | Campagne d’octobre 2026 | Entraînement / validation / test | RECITAL 2025 et AfriLang AI 2026 |
@@ -24,7 +35,7 @@ flowchart LR
     OCR --> Evaluation["Évaluation"]
 ```
 
-## 📂 Projets et ressources
+### Ressources publiques
 
 <table>
   <tr>
@@ -57,10 +68,26 @@ Sur les **401 images** du test expérimental, V12 mesure **33,54 % d’erreur pa
 
 </details>
 
-## 📚 Articles
+## 🔍 Recherche d’information et RAG
 
-- **RECITAL 2025** · Samy Ouzerrout et Idriss Saadallah. [Réhabiliter l’écriture Ajami : un levier technologique pour l’alphabétisation en Afrique](https://aclanthology.org/2025.jeptalnrecital-recital.14/). Présentation du corpus multilingue AjamiXTranslit.
-- **AfriLang AI 2026** · Idriss Saadallah et Samy Ouzerrout. [Reading Between Scripts: Direct Cross-Script Recognition and Error Analysis of Hausa Ajami Manuscripts](https://openreview.net/forum?id=v3tQ0MlN0o). Analyse de la reconnaissance des manuscrits haoussa. [Liste officielle des articles acceptés](https://afrilangai.github.io/accepted-papers/).
+Travail collectif sur l’effet du découpage de documents dans un système de génération augmentée par recherche pour la détection de la désinformation en santé. [Étude AIxPAC](https://ceur-ws.org/Vol-3923/Paper_5.pdf).
+
+## 🛠️ Contributions techniques publiques
+
+[![Tests OCR](https://github.com/IX-World/OCR-AJAMI-Hausa/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/IX-World/OCR-AJAMI-Hausa/actions/workflows/tests.yml)
+
+- **Automatisation des tests.** [PR d’intégration de la CI](https://github.com/IX-World/OCR-AJAMI-Hausa/pull/3) et [exécution de référence sur `main`](https://github.com/IX-World/OCR-AJAMI-Hausa/actions/runs/49137294851) avec 50 tests unitaires et un parcours OCR sur des images synthétiques.
+- **Évaluation expérimentale.** [Comparaison V9 à V12 sur la même partition](https://github.com/IX-World/OCR-AJAMI-Hausa/blob/main/models/v12_all_grouped_20261018/COMPARISON.md), avec résultats par caractère et par mot, limites de généralisation et métriques détaillées.
+- **Documentation des résultats.** [Versions et rapports publics](https://github.com/IX-World/OCR-AJAMI-Hausa/releases), dont le [bilan V13](https://github.com/IX-World/OCR-AJAMI-Hausa/releases/tag/v13-hausa-all-grouped-20261018) qui documente la baisse de performance observée face à V10 et V12.
+
+## 📚 Publications sélectionnées
+
+- **AfriLang AI 2026, article accepté** · **Idriss Saadallah** et Samy Ouzerrout. [Reading Between Scripts: Direct Cross-Script Recognition and Error Analysis of Hausa Ajami Manuscripts](https://openreview.net/forum?id=v3tQ0MlN0o). Analyse de la reconnaissance des manuscrits haoussa. [Liste officielle des articles acceptés](https://afrilangai.github.io/accepted-papers/).
+- **RECITAL 2025** · Samy Ouzerrout et **Idriss Saadallah**. [Réhabiliter l’écriture Ajami : un levier technologique pour l’alphabétisation en Afrique](https://aclanthology.org/2025.jeptalnrecital-recital.14/). Présentation du corpus multilingue AjamiXTranslit.
+- **AIxPAC 2024, actes CEUR-WS 2025** · Walid Taib, **Idriss Saadallah** et coll. [Health Misinformation Detection: A Chunking Strategy Integrated to Retrieval-Augmented Generation](https://ceur-ws.org/Vol-3923/Paper_5.pdf). Article court sur le découpage des documents en RAG.
+
+[Publications sur Google Scholar](https://scholar.google.com/citations?user=pTz-PlsAAAAJ)
+
 
 ## 🧰 Outils
 
@@ -74,4 +101,4 @@ Sur les **401 images** du test expérimental, V12 mesure **33,54 % d’erreur pa
 
 ## 📊 Activité GitHub
 
-[Calendrier des contributions](https://github.com/IX-World?tab=overview) · [Dépôts publics](https://github.com/IX-World?tab=repositories) · [Badges GitHub](https://github.com/IX-World?tab=achievements)
+[Calendrier et aperçu d’activité](https://github.com/IX-World?tab=overview#js-contribution-activity-description) · [PR publiques fusionnées](https://github.com/search?q=author%3AIX-World%20is%3Apr%20is%3Apublic%20is%3Amerged&type=pullrequests) · [Issues publiques](https://github.com/search?q=author%3AIX-World%20is%3Aissue%20is%3Apublic&type=issues) · [Badges GitHub](https://github.com/IX-World?tab=achievements)
