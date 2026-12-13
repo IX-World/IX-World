@@ -80,6 +80,13 @@ Travail collectif sur l’effet du découpage de documents dans un système de g
 - **Évaluation expérimentale.** [Comparaison V9 à V12 sur la même partition](https://github.com/IX-World/OCR-AJAMI-Hausa/blob/main/models/v12_all_grouped_20261018/COMPARISON.md), avec résultats par caractère et par mot, limites de généralisation et métriques détaillées.
 - **Documentation des résultats.** [Versions et rapports publics](https://github.com/IX-World/OCR-AJAMI-Hausa/releases), dont le [bilan V13](https://github.com/IX-World/OCR-AJAMI-Hausa/releases/tag/v13-hausa-all-grouped-20261018) qui documente la baisse de performance observée face à V10 et V12.
 
+## 🤝 Contributions à d’autres projets GitHub
+
+Sur d’autres projets GitHub, j’interviens comme **AI Scientist & Engineer**. Mon rôle est de transformer un besoin en solution testable, de la conception à l’implémentation et à la validation.
+
+- **IA appliquée.** Je prépare les données, prototype des approches et compare leurs résultats par l’évaluation de modèles et l’analyse d’erreurs.
+- **Ingénierie logicielle.** J’intègre ces approches dans des applications, j’automatise les tests et je documente les choix techniques. Les issues et les pull requests facilitent le suivi des changements et la reprise du code.
+
 ## 📚 Publications sélectionnées
 
 - **AfriLang AI 2026, article accepté** · **Idriss Saadallah** et Samy Ouzerrout. [Reading Between Scripts: Direct Cross-Script Recognition and Error Analysis of Hausa Ajami Manuscripts](https://openreview.net/forum?id=v3tQ0MlN0o). Analyse de la reconnaissance des manuscrits haoussa. [Liste officielle des articles acceptés](https://afrilangai.github.io/accepted-papers/).
