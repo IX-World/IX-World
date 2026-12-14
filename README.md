@@ -16,9 +16,9 @@ I build tools to read handwritten manuscripts in low-resource languages. I also 
 
 [![Policy CI](https://github.com/IX-World/Agentic-CICD-Orchestrator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/IX-World/Agentic-CICD-Orchestrator/actions/workflows/ci.yml)
 
-A change meant to clean up spaces silently turns **Café noir** into **Cafe noir**. I built a Python demo where three deterministic agents check the proposed rules, guide a repair and leave the final decision to a human. Explore the failed check, the fix and a case where conflicting requirements stop the pipeline.
+I built a **document review harness** for two synthetic cases, a French hospital discharge letter and a health data processing agreement. A reader and a critic use the same local language model. In one run, both cited a retention clause for the wrong obligation. The rules flagged the citation for a lawyer to check. The demo shows the evidence, errors, latency and cost of each call.
 
-**[▶ Explore the demo](https://ix-world.github.io/Agentic-CICD-Orchestrator/)** · [Source code](https://github.com/IX-World/Agentic-CICD-Orchestrator/tree/main/orchestrator) · [CI reports](https://github.com/IX-World/Agentic-CICD-Orchestrator/actions/workflows/ci.yml)
+**[▶ Compare the two V2 runs](https://ix-world.github.io/Agentic-CICD-Orchestrator/)** · [Source code](https://github.com/IX-World/Agentic-CICD-Orchestrator/tree/main/harness) · [CPU inference](https://github.com/IX-World/Agentic-CICD-Orchestrator/actions/runs/49319091303) · [V1 policy repair](https://ix-world.github.io/Agentic-CICD-Orchestrator/v1.html)
 
 ### [Hausa Ajami OCR](https://github.com/IX-World/OCR-AJAMI-Hausa)
 

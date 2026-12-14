@@ -16,9 +16,9 @@ Je développe des outils de reconnaissance de manuscrits pour des langues peu do
 
 [![Tests des règles de normalisation](https://github.com/IX-World/Agentic-CICD-Orchestrator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/IX-World/Agentic-CICD-Orchestrator/actions/workflows/ci.yml)
 
-Une modification censée nettoyer les espaces transforme **Café noir** en **Cafe noir**. J’ai conçu une démo Python où trois agents déterministes vérifient les règles proposées, orientent la correction et laissent la décision finale à une personne. On peut suivre le test en échec, la correction et un cas où des exigences contradictoires imposent l’arrêt.
+J’ai conçu un **outil de revue documentaire multi-agents** autour de deux pièces fictives, une lettre de sortie d’hôpital et un contrat de sous-traitance de données de santé. Le lecteur et le relecteur utilisent le même modèle de langue local. Tous deux ont cité une clause de conservation pour justifier une autre obligation. Les règles ont signalé ce passage pour revue par un avocat. La démo montre les preuves, les erreurs, le temps et le coût de chaque appel.
 
-**[▶ Explorer la démo](https://ix-world.github.io/Agentic-CICD-Orchestrator/)** · [Code source](https://github.com/IX-World/Agentic-CICD-Orchestrator/tree/main/orchestrator) · [Rapports de CI](https://github.com/IX-World/Agentic-CICD-Orchestrator/actions/workflows/ci.yml)
+**[▶ Comparer les deux essais de la V2](https://ix-world.github.io/Agentic-CICD-Orchestrator/)** · [Code source](https://github.com/IX-World/Agentic-CICD-Orchestrator/tree/main/harness) · [Inférence CPU](https://github.com/IX-World/Agentic-CICD-Orchestrator/actions/runs/49319091303) · [V1 et correction de règles](https://ix-world.github.io/Agentic-CICD-Orchestrator/v1.html)
 
 ### [OCR de manuscrits haoussa en ajami](https://github.com/IX-World/OCR-AJAMI-Hausa)
 
