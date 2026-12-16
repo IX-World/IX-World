@@ -25,7 +25,7 @@ I built a **document review harness** for two synthetic cases, a French hospital
 [![OCR tests](https://github.com/IX-World/OCR-AJAMI-Hausa/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/IX-World/OCR-AJAMI-Hausa/actions/workflows/tests.yml)
 [![Zenodo DOI for the V12 code](https://zenodo.org/badge/DOI/10.5281/zenodo.25163095.svg)](https://doi.org/10.5281/zenodo.25163095)
 [![OpenSSF Best Practices Silver](https://www.bestpractices.dev/projects/18114/badge)](https://www.bestpractices.dev/en/projects/18114/silver)
-[![OpenSSF Baseline Level 2](https://www.bestpractices.dev/projects/18114/baseline)](https://www.bestpractices.dev/en/projects/18114/baseline-2)
+[![OpenSSF Baseline Level 3](https://www.bestpractices.dev/projects/18114/baseline)](https://www.bestpractices.dev/en/projects/18114/baseline-3)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/IX-World/OCR-AJAMI-Hausa/badge)](https://scorecard.dev/viewer/?uri=github.com/IX-World/OCR-AJAMI-Hausa)
 
 I develop and evaluate models that read handwritten Hausa in Ajami, an Arabic-based script, and transcribe it into Latin letters. Our October 2026 experiment grouped **5,573 images by manuscript** to test how well the models read previously unseen sources.
