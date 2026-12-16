@@ -25,7 +25,7 @@ J’ai conçu un **outil de revue documentaire multi-agents** autour de deux pi�
 [![Tests OCR](https://github.com/IX-World/OCR-AJAMI-Hausa/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/IX-World/OCR-AJAMI-Hausa/actions/workflows/tests.yml)
 [![DOI Zenodo du code V12](https://zenodo.org/badge/DOI/10.5281/zenodo.25163095.svg)](https://doi.org/10.5281/zenodo.25163095)
 [![OpenSSF Best Practices Silver](https://www.bestpractices.dev/projects/18114/badge)](https://www.bestpractices.dev/en/projects/18114/silver)
-[![OpenSSF Baseline Level 1](https://www.bestpractices.dev/projects/18114/baseline)](https://www.bestpractices.dev/en/projects/18114/baseline-1)
+[![OpenSSF Baseline Level 2](https://www.bestpractices.dev/projects/18114/baseline)](https://www.bestpractices.dev/en/projects/18114/baseline-2)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/IX-World/OCR-AJAMI-Hausa/badge)](https://scorecard.dev/viewer/?uri=github.com/IX-World/OCR-AJAMI-Hausa)
 
 Je développe et évalue des modèles qui transcrivent en alphabet latin des manuscrits haoussa rédigés en ajami, une écriture dérivée de l’arabe. En octobre 2026, nous avons regroupé **5 573 images** selon leur manuscrit d’origine pour tester les modèles sur des sources qu’ils n’avaient jamais vues.
